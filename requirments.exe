@@ -1,0 +1,14 @@
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+## Features
+- Data preprocessing using Pandas
+- Statistical analysis of gait data
+- Data visualization with charts and heatmaps
+- Machine Learning model training
+- Accuracy evaluation
+- Person prediction using gait features
